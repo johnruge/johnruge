@@ -3,7 +3,6 @@
 </p> -->
 
 #### About me
-- CS student at [The University of Chicago](https://cs.uchicago.edu/) (Class of 2027)
-- Summer 2026 Software Engineering Intern at [HubSpot](https://www.hubspot.com/)
-- Interested in software engineering
+- cs student at [uchicago](https://cs.uchicago.edu/) (class of 2027)
+- summer 2026 software engineering intern at [HubSpot](https://www.hubspot.com/)
 - [my website](https://www.johnrugemalila.com/)
