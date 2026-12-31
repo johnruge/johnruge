@@ -6,3 +6,4 @@
 - CS student at [The University of Chicago](https://cs.uchicago.edu/) (Class of 2027)
 - Summer 2026 Software Engineering Intern at [HubSpot](https://www.hubspot.com/)
 - Interested in software engineering
+- [my website](https://www.johnrugemalila.com/)
