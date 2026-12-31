@@ -4,5 +4,5 @@
 
 #### about me
 - cs student at [uchicago](https://cs.uchicago.edu/) (class of 2027)
-- summer 2026 software engineering intern at [HubSpot](https://www.hubspot.com/)
+- summer 2026 software engineering intern at [hubSpot](https://www.hubspot.com/)
 - [my website](https://www.johnrugemalila.com/)
